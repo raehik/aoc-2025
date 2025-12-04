@@ -1,0 +1,47 @@
+cabal-version: 1.12
+
+-- This file has been generated from package.yaml by hpack version 0.38.2.
+--
+-- see: https://github.com/sol/hpack
+
+name:           aoc2025-raehik
+version:        0.1.0
+synopsis:       raehik's solutions for the Advent of Code 2025.
+description:    Please see README.md.
+category:       Types, Data
+author:         Ben Orchard
+maintainer:     Ben Orchard <thefirstmuffinman@gmail.com>
+license:        MIT
+license-file:   LICENSE
+build-type:     Simple
+tested-with:
+    GHC==9.12
+extra-source-files:
+    README.md
+    CHANGELOG.md
+
+library
+  exposed-modules:
+      Raehik.Aoc2025.Inputs.Day01
+      Raehik.Aoc2025.Solutions.Day01
+  other-modules:
+      Paths_aoc2025_raehik
+  hs-source-dirs:
+      src
+  default-extensions:
+      LambdaCase
+      NoStarIsType
+      DerivingVia
+      DeriveAnyClass
+      GADTs
+      RoleAnnotations
+      DefaultSignatures
+      TypeFamilies
+      DataKinds
+      MagicHash
+  ghc-options: -fhide-source-paths -Wall
+  build-depends:
+      base
+    , defun-core
+    , symparsec
+  default-language: GHC2021
